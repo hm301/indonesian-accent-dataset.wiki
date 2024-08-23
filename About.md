@@ -1,0 +1,2 @@
+This repository contains Indonesian pronunciation data with Batak, Javanese, Malay, Sundanese, and Papuan accents.
+Feature extraction is performed on sample data using the MFCC algorithm. The number of MFCC coefficients taken is 12 coefficients.
